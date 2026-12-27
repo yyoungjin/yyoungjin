@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/yyoungjin"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-yyoungjin-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="mailto:emzmfdudwls12@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-emzmfdudwls12%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/youngjin-noh-52a5b42a6"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Youngjin%20Noh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/yyoungjin"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Youngjin%20Noh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://velog.io/@yyoungjin"><img alt="Velog" src="https://img.shields.io/badge/Velog-yyoungjin-20C997?style=for-the-badge&logo=velog&logoColor=white" /></a>
 </p>
 
@@ -21,13 +21,13 @@
   <h3>Hi, I'm Youngjin Noh.</h3>
 
   <p>
-    Backend and AI Agent Engineer studying Computer Science at Hanyang University.
+    Software Engineer on the Clumio team at Commvault, working on Amazon S3 backup and restore.
   </p>
   <p>
-    I build reliable backend systems, data pipelines, workflow automation, and practical AI/LLM-powered products.
+    I build backend systems and internal platforms in Python, Go, and Java/Kotlin with Spring.
   </p>
   <p>
-    I care about observability, reproducible infrastructure, clear documentation, and services that stay trustworthy in real operating environments.
+    I like turning repetitive work into tools that a whole team can use.
   </p>
 
   <blockquote>
@@ -40,37 +40,52 @@
 
 ## Current Focus
 
-- Backend reliability, async processing, transaction consistency, and observability
-- AI/LLM workflows that turn messy real-world data into usable operations
-- Cloud and on-premise infrastructure with Docker, Ansible, Terraform, GitHub Actions, and Linux
-- User-facing services where payment, order state, logs, and recovery flows must be dependable
+- Amazon S3 backup and restore at Clumio, checked against real AWS environments
+- Transaction consistency, concurrency control, and asynchronous processing
+- Internal platforms and workflow automation, including LLM-based analysis
+- Cloud and on-premise infrastructure with Terraform, Docker, Ansible, and GitHub Actions
 
-## Experience Highlights
+## Open Source
 
-- **TheGrowth | AX / Data Engineer**  
-  Built AI-assisted influencer and short-form content analysis workflows, automated repetitive data work, reduced a daily 4-hour operation to around 5 minutes, and centralized fragmented Python pipelines into a web portal. Also built secure Ubuntu on-premise infrastructure with Docker, Jenkins/GitHub Actions, Ansible, Minikube, and GitHub ARC under strict inbound network limits.
+- **[MiniStack](https://github.com/ministackorg/ministack)**, a local AWS emulator written in Python  
+  Fixed S3 events from versioned buckets reaching EventBridge without the object version ID. Compared the result with real AWS and added regression tests. ([PR #3072](https://github.com/ministackorg/ministack/pull/3072), merged · [Issue #3071](https://github.com/ministackorg/ministack/issues/3071))
 
-- **Molcube | Backend Engineer**  
-  Designed a Django-based asynchronous error logging system using Redis buffering and batch processing. Structured custom exceptions and middleware so production errors could be classified, observed, and processed without slowing core business logic.
+## Featured Project
 
-- **Ournight | Backend & DevOps Developer**  
-  Built a university festival pub real-time ordering system with Spring, Redis state versioning, long polling, payment flow, and concurrency-safe shared cart behavior.  
-  Service: [ournight.co.kr](https://ournight.co.kr)
+### [University Festival Pub Ordering System](https://github.com/yyoungjin/our-night-backend)
 
-- **KOPLE | Early Member / Backend Developer**  
-  Service: [thekople.com](https://thekople.com)
+A team project in Kotlin, Spring Boot, PostgreSQL, and Redis. Guests at one table fill a shared cart from a QR code, and staff handle payment, cooking, and serving on a live POS screen.
 
-- **Freelance Software Consultant & Developer**  
-  Delivered multiple software projects from requirement discovery to deployment and handoff, including Python RPA, data pipelines, backend systems, and user-facing services.
+- Two pubs ran it for three nights in May 2026: **755 orders** from **189 guests**
+- **10,593 POS events**, all published to Redis Streams through a transactional outbox (p95 491 ms)
+- Atomic cart updates and order commits with Lua scripts, version checks, and token locks
+- A unique commit ID on every order, so a retry is saved only once
 
-## Selected Achievements
+## Experience
 
-- Hanyang University Computer Science, GPA 4.17 / 4.5, Major GPA 4.18 / 4.5
-- OPIc Advanced Low
-- Hanyang University Algorithm Competition, Excellence Award
-- Launched a value-based dating platform with 1,000+ registered users and 300+ payments
-- Developed an automated guard-duty scheduling system adopted across Army Mechanized School training companies
-- Hanyang University Student Council Executive Member
+| Company | Role | Period |
+| --- | --- | --- |
+| **Commvault** (Clumio Team) | Software Engineer | Oct 2026 – Present |
+| **Moloco** (Ads Experience Team) | Software Engineer Intern | Sep 2026 – Oct 2026 |
+| **Boeing Korea** | Backend Engineer Intern | Jul 2026 – Sep 2026 |
+| **TheGrowth** (AX Team) | Software Engineer | Jan 2026 – Feb 2026 |
+| **Molcube** (Dev Team) | Fullstack Engineer Intern | Sep 2025 – Dec 2025 |
+| **Freelance** | Backend & AI Solutions Developer | Sep 2024 – Jul 2025 |
+| **[TheKople](https://thekople.com)** | Co-founder, former CTO | Sep 2024 – Mar 2025 |
+
+- **TheGrowth:** built an internal platform that lets non-engineering teams run Python workflows and check the results themselves
+- **Molcube:** built a Django error-logging pipeline with Redis buffering that cut database writes to 20% of the previous design
+- **TheKople:** led product and engineering for a global dating platform with more than 4,000 registered users
+
+## Education & Achievements
+
+- B.S. in Computer Science, Hanyang University (Aug 2026), GPA 4.15 / 4.5
+- AWS Certified Solutions Architect – Associate
+- Engineer Information Processing (Korea)
+- Hanyang University Algorithm Competition, Excellence Award (3rd of 68 teams)
+- OPIc English, Advanced Low
+- Wrote a guard-duty scheduling program adopted by every training company at the Army Mechanized School
+- Hanyang University Student Council, Executive Member
 
 ## Tech Stack
 
@@ -80,7 +95,9 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
   <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
   <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring" />
   <img src="https://img.shields.io/badge/REST%20API-005571?style=for-the-badge" alt="REST API" />
 </p>
@@ -118,5 +135,3 @@
   <img src="https://img.shields.io/badge/RPA-FF6B00?style=for-the-badge" alt="RPA" />
   <img src="https://img.shields.io/badge/Workflow%20Automation-0F766E?style=for-the-badge" alt="Workflow Automation" />
 </p>
-
-
