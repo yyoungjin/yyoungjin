@@ -12,7 +12,6 @@
 </p>
 
 <p align="center">
-  <img align="center" src="https://mazandi.herokuapp.com/api?handle=emzmfdudwls&theme=cold" alt="mazandi profile" />
   <img align="center" src="https://mazassumnida.wtf/api/v2/generate_badge?boj=emzmfdudwls" alt="Solved.ac profile" />
 </p>
 
