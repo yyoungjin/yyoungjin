@@ -46,8 +46,15 @@
 
 ## Open Source
 
-- **[MiniStack](https://github.com/ministackorg/ministack)**, a local AWS emulator written in Python  
-  Fixed S3 events from versioned buckets reaching EventBridge without the object version ID. Compared the result with real AWS and added regression tests. ([PR #3072](https://github.com/ministackorg/ministack/pull/3072), merged · [Issue #3071](https://github.com/ministackorg/ministack/issues/3071))
+### [MiniStack](https://github.com/ministackorg/ministack)
+
+A local AWS emulator written in Python. Merged fixes for its S3 service, each compared with real AWS and covered by regression tests:
+
+| Merged PR | Fix | Issue |
+| --- | --- | --- |
+| [#3086](https://github.com/ministackorg/ministack/pull/3086) | Copy objects between AWS accounts when the bucket policy allows it | [#3085](https://github.com/ministackorg/ministack/issues/3085) |
+| [#3081](https://github.com/ministackorg/ministack/pull/3081) | Send annotation events to EventBridge with their own event type | [#3080](https://github.com/ministackorg/ministack/issues/3080) |
+| [#3072](https://github.com/ministackorg/ministack/pull/3072) | Include the object version ID in EventBridge events of versioned buckets | [#3071](https://github.com/ministackorg/ministack/issues/3071) |
 
 ## Featured Project
 
