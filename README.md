@@ -52,6 +52,7 @@ A local AWS emulator written in Python. Merged fixes for its S3 service, each co
 
 | Merged PR | Fix | Issue |
 | --- | --- | --- |
+| [#3088](https://github.com/ministackorg/ministack/pull/3088) | Support inventory configurations; deleting one no longer deletes the bucket | [#3087](https://github.com/ministackorg/ministack/issues/3087) |
 | [#3086](https://github.com/ministackorg/ministack/pull/3086) | Copy objects between AWS accounts when the bucket policy allows it | [#3085](https://github.com/ministackorg/ministack/issues/3085) |
 | [#3081](https://github.com/ministackorg/ministack/pull/3081) | Send annotation events to EventBridge with their own event type | [#3080](https://github.com/ministackorg/ministack/issues/3080) |
 | [#3072](https://github.com/ministackorg/ministack/pull/3072) | Include the object version ID in EventBridge events of versioned buckets | [#3071](https://github.com/ministackorg/ministack/issues/3071) |
